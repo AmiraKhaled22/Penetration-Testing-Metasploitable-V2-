@@ -1,1 +1,5 @@
+Metasploitable 2: 
 
+A hands-on penetration testing walkthrough of Metasploitable 2, covering the complete attack lifecycle from reconnaissance and enumeration to exploitation, privilege escalation, credential dumping, persistence, and root compromise.
+
+The report demonstrates multiple attack paths using tools such as Nmap, Metasploit, Hydra, Gobuster, Netcat, John the Ripper, and Wireshark in a safe lab environment for educational purposes only.
