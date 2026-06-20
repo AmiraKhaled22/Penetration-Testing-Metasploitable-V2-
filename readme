@@ -1,5 +1,42 @@
-Metasploitable 2: 
+# Metasploitable 2: 
 
-A hands-on penetration testing walkthrough of Metasploitable 2, covering the complete attack lifecycle from reconnaissance and enumeration to exploitation, privilege escalation, credential dumping, persistence, and root compromise.
+A comprehensive penetration testing walkthrough of the Metasploitable 2 vulnerable machine, demonstrating multiple attack paths from initial reconnaissance to full root compromise in a controlled lab environment.
 
-The report demonstrates multiple attack paths using tools such as Nmap, Metasploit, Hydra, Gobuster, Netcat, John the Ripper, and Wireshark in a safe lab environment for educational purposes only.
+This project documents the complete methodology used to identify, analyze, exploit, and chain together vulnerabilities across network services, web applications, databases, file-sharing services, and legacy protocols. The walkthrough covers both manual exploitation techniques and automated approaches using industry-standard security tools.
+
+## Topics Covered
+
+* Network reconnaissance and service enumeration with Nmap
+* Vulnerability analysis and verification
+* Exploitation of known CVEs and misconfigurations
+* Web application compromise
+* Database exploitation
+* SMB, NFS, and legacy protocol attacks
+* Credential harvesting and password cracking
+* Privilege escalation techniques
+* Persistence mechanisms
+* Lateral movement concepts
+* Attack chain development and impact analysis
+* Security lessons learned and remediation recommendations
+
+## Tools Used
+
+* Nmap
+* Metasploit Framework
+* Hydra
+* Netcat
+* Gobuster
+* smbclient
+* msfvenom
+* John the Ripper
+* Wireshark
+
+## Lab Environment
+
+* Attacker Machine: Kali Linux
+* Target Machine: Metasploitable 2
+* Isolated host-only virtual network
+
+## Disclaimer
+
+This repository is intended strictly for educational purposes and authorized security training. All testing was performed against Metasploitable 2, an intentionally vulnerable virtual machine designed for learning penetration testing techniques. Do not attempt these techniques against systems without explicit authorization.
