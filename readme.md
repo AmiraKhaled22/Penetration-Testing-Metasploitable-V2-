@@ -1,4 +1,5 @@
 # Metasploitable 2: 
+medium: https://medium.com/p/b42cc1968649?postPublishedType=initial 
 
 A comprehensive penetration testing walkthrough of the Metasploitable 2 vulnerable machine, demonstrating multiple attack paths from initial reconnaissance to full root compromise in a controlled lab environment.
 
